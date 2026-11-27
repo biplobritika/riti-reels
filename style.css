@@ -1,0 +1,20 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#090909;color:#fff;font-family:Arial,sans-serif;overflow:hidden}
+.topbar{position:fixed;z-index:5;top:0;left:0;right:0;height:54px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(#000b,transparent)}
+.brand{font-size:20px;font-weight:800;letter-spacing:-.5px}.brand span{color:#ff3158}.top-actions{font-size:13px;font-weight:700;display:flex;gap:7px;align-items:center}.live-dot{width:7px;height:7px;border-radius:50%;background:#ff3158}
+.feed{height:100dvh;width:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior-y:contain;scrollbar-width:none}.feed::-webkit-scrollbar{display:none}
+.reel{height:100dvh;width:100%;position:relative;scroll-snap-align:start;background:#171717;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.reel video{width:100%;height:100%;object-fit:cover;background:#161616}
+.reel:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#0009);pointer-events:none}
+.reel-info{position:absolute;z-index:2;left:16px;right:78px;bottom:34px;text-shadow:0 1px 4px #000}
+.reel-info h3{font-size:16px;margin:0 0 8px}.reel-info p{font-size:13px;line-height:1.4;margin:0;color:#eee}
+.actions{position:absolute;z-index:3;right:13px;bottom:48px;display:flex;flex-direction:column;gap:20px;align-items:center}
+.action{border:0;background:#ffffff20;color:#fff;border-radius:50%;width:46px;height:46px;font-size:21px;display:grid;place-items:center;backdrop-filter:blur(5px)}
+.action small{font-size:10px;margin-top:3px}.action-wrap{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px}
+.mute{position:absolute;z-index:3;top:66px;right:14px;background:#0007;border:0;color:#fff;border-radius:22px;padding:9px 12px}
+.progress{position:absolute;z-index:3;top:55px;left:15px;font-size:11px;background:#0007;padding:6px 9px;border-radius:20px}
+.ad-screen{position:fixed;z-index:10;inset:0;background:#090909f2;display:flex;align-items:center;justify-content:center;padding:24px}
+.ad-screen.hidden,.toast.hidden{display:none}.ad-card{width:min(100%,360px);border:1px solid #ffffff22;background:#191919;border-radius:22px;padding:28px 22px;text-align:center;box-shadow:0 20px 70px #0008}
+.ad-label{font-size:10px;letter-spacing:2px;color:#aaa}.ad-icon{width:66px;height:66px;margin:24px auto 16px;border-radius:50%;display:grid;place-items:center;background:#ff3158;font-size:26px}
+.ad-card h2{margin:0 0 10px}.ad-card p{font-size:14px;line-height:1.5;color:#c9c9c9}.continue-btn{width:100%;border:0;border-radius:12px;padding:14px;background:#ff3158;color:#fff;font-size:15px;font-weight:700;margin:18px 0 10px}.ad-card small{color:#888;font-size:10px}
+.toast{position:fixed;z-index:20;bottom:20px;left:50%;transform:translateX(-50%);background:#222;padding:10px 15px;border-radius:20px;font-size:12px}
+@media(min-width:600px){.reel{max-width:430px;margin:auto}.feed{background:#111}.topbar{max-width:430px;left:50%;transform:translateX(-50%)}}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#090909">
+  <title>Riti Reels</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Riti <span>Reels</span></div>
+    <div class="top-actions"><span class="live-dot"></span><span>For You</span></div>
+  </header>
+
+  <main id="feed" class="feed" aria-label="Reels feed"></main>
+
+  <div id="adScreen" class="ad-screen hidden" role="dialog" aria-modal="true">
+    <div class="ad-card">
+      <div class="ad-label">ADVERTISEMENT</div>
+      <div class="ad-icon">▶</div>
+      <h2>একটু বিরতি নিন</h2>
+      <p>এটি Demo Advertisement Screen। পরে এখানে Monetag-এর বিজ্ঞাপন যুক্ত করা হবে।</p>
+      <button id="continueBtn" class="continue-btn">Continue to next Reel</button>
+      <small>Demo only · No real ad is shown</small>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
